@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>門號搜尋與數字易經</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>門號搜尋與數字易經</h1>
+      <p>完整 10 碼分析，不只看尾數。適合 iOS / Android 直接開啟。</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <label>輸入門號、尾碼或關鍵數字
+        <input id="keyword" inputmode="numeric" autocomplete="off" placeholder="例如 6868、391494、0916859493">
+      </label>
+      <div class="button-row">
+        <button id="searchBtn" type="button" class="primary">搜尋快照資料</button>
+        <button id="analyzeBtn" type="button">只分析輸入號碼</button>
+      </div>
+      <p class="hint">快照資料來自目前抓到的官方頁資料；正式申辦前仍要回官方頁確認是否尚可申辦。</p>
+    </section>
+
+    <section class="panel official">
+      <strong>官方複查入口</strong>
+      <div class="links">
+        <a href="https://www.fetnet.net/estore/rateplan/theme-number" target="_blank" rel="noreferrer">遠傳主題門號</a>
+        <a href="https://bms.cht.com.tw/mbms/NewApply/findAvailable.jsp" target="_blank" rel="noreferrer">中華電信門號查詢</a>
+        <a href="https://www.myfone.com.tw/emyfone/" target="_blank" rel="noreferrer">台灣大 myfone</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div id="status" class="status">資料載入中...</div>
+    </section>
+
+    <section id="singlePanel" class="panel hidden">
+      <h2>輸入號碼分析</h2>
+      <div id="singleResult"></div>
+    </section>
+
+    <section class="panel">
+      <h2>搜尋結果</h2>
+      <div id="results" class="cards"></div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
